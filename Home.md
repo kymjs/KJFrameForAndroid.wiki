@@ -2,7 +2,7 @@
 KJFrameForAndroid also called KJLibrary.It's a android's ORM and IOC framework. And include UILibrary,UtilsLibrary,HttpLibrary,BitmapLibrary,DBLibrary.
 KJFrameForAndroid's designed to warp android native SDK complex to simplify.
 However,KJFrameForAndroid is free open source object.
-#Integrating KJFrameForAndroid to your project
+## Integrating KJFrameForAndroid to your project
 You can include in two ways<br>
 >Create /binrary/kjlibrary.jar and include as jar dependency to your project.<br>
 >Include the KJFrameForAndroid project as Library Dependency in your project.<br>
