@@ -15,7 +15,7 @@ You can include in two ways<br>
 
 ## UILibrary
 **UILibrary -> Widget function**
-import in common use widget,for example, can pull's ListView/ScrollView; can double click zoom's ImageView.
+import in common use widget,for example, can pull's ListView/ScrollView; can double click zoom's ImageView.<br>
 **UILibrary -> Topology function**
 import a Activity inheritance link.Get topology all function, you can extends org.kymjs.aframe.ui.activity.BaseActivity for your Activity,
 or extends org.kymjs.aframe.ui.fragment.BaseFragment for your Fragment.
@@ -53,7 +53,7 @@ public class TabExample extends BaseActivity {
     }
 }
 ```
-in topology method called queue：
+in topology method called queue：<br>
 *setRootView();<br>
 *@BindView<br>
 *initDataWithThread();（asynchronous，called in thread）<br>
@@ -62,12 +62,12 @@ in topology method called queue：
 *registerBroadcast();<br>
 
 ## BitmapLibrary
-Can whichever View set image(for ImageView set src;for View set background).
-Loading bitmap,never out of memory exception.
-defualt make use of memory least recently used + disk least recently used cache image.
-** before in android 2.3, we used to SoftReference or WeakReference to cache image. However,on the basis of Google
+Can whichever View set image(for ImageView set src;for View set background).<br>
+Loading bitmap,never out of memory exception.<br>
+defualt make use of memory least recently used + disk least recently used cache image.<br>
+**before in android 2.3, we used to SoftReference or WeakReference to cache image. However,on the basis of Google
 represent, System.gc() more likely recovery to SoftReference or WeakReference.And into android 3.0,image data for cache
-in memory,will difficult recovery, have possible crash. BitmapLibrary make use of lru algorithm manager cache called;**
+in memory,will difficult recovery, have possible crash. BitmapLibrary make use of lru algorithm manager cache called**
 
 ```java
 
@@ -86,7 +86,7 @@ kjb.display(textView, "http://www.eoeandroid.com/data/attachment/forum/201107/18
 ## HttpLibrary
 Android has provided two HTTP Clients AndroidHttpClient (Extended from apache HTTPClient) and HttpUrlConnection to make a HTTP Request. 
 You can select which Http client.
-### 普通get方法示例：
+### get method request JSON example
 ```java
 // 使用HttpClient
 KJHttp kjh = new KJHttp();
@@ -109,7 +109,7 @@ kjh.urlGet("http://my.oschina.net/kymjs/blog", new StringRespond(){
 
 ```
 
-### 普通post请求JSON方法示例：
+### post request JSON example
 ```java
 // 使用HttpClient
 KJHttp kjh = new KJHttp();
@@ -192,7 +192,7 @@ kjh.urlDownload(mEt.getText().toString(), "/storage/sdcard0/3.png",file);
 in android orm framework. Make use of sqlite handle. one line just to add/delete/update/query. holder one-more,more-one entity<br>
 About DataBase function，comes frome to afinal object. Thinks.[https://github.com/kymjs/afinal]<br>
 ```java
-//普通数据存储
+// data file
 KJDB db = KJDB.create(this);
 User ugc = new User(); //warn: The ugc must have id field or @ID annotate
 ugc.setEmail("kymjs123@gmail.com");
@@ -223,6 +223,7 @@ List<Parent> all = db.findAll(Parent.class);
 
 ```
 ## UtilsLibrary
+you can see package org.kymjs.aframe.utils
 包含了应用开发中的常用工具类，例如系统级别的Log管理、网络状态监测、Bitmap压缩工具类、获取屏幕宽高以及单位转换的工具类、错误信息处理与文件处理工具类、preference工具类、字符串操作与常用正则判断等。详细内容请自行查看项目文件中org.kymjs.aframe.utils包下的内容[更多介绍...](http://my.oschina.net/kymjs/blog)<br><br>
 
 ##License
