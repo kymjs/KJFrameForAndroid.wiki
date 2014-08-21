@@ -1,9 +1,9 @@
 ## What KJFrameForAndroid?
 *explain: thinks for you follow this framework.I'll a little bit of English.So,hope you can understand my translation.You can tell me letter for kymjs123@gmail.com,thinks*<br>
 
-<br>KJFrameForAndroid also called KJLibrary.It's a android's ORM and IOC framework. And include UILibrary,UtilsLibrary,HttpLibrary,BitmapLibrary,DBLibrary.
-KJFrameForAndroid's designed to warp android native SDK complex to simplify.
+<br>KJFrameForAndroid is also called KJLibrary. It's an Android ORM and IOC framework and includes UILibrary, UtilsLibrary, HttpLibrary, BitmapLibrary, DBLibrary. KJFrameForAndroid is designed to wrap complexity of the Android native SDK and keep things simple.
 However,KJFrameForAndroid is free open source object.
+
 ## Integrating KJFrameForAndroid to your project
 You can include in two ways<br>
 >Create /binrary/kjlibrary.jar and include as jar dependency to your project.<br>
