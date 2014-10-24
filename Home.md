@@ -1,6 +1,5 @@
 #KJFrameForAndroid
 [![Android Arsenal](http://img.shields.io/badge/Android%20Arsenal-KJFrameForAndroid-blue.svg?style=flat)](http://android-arsenal.com/details/1/836)
-[![Travis CI](https://travis-ci.org/kymjs/KJFrameForAndroid.svg?)](https://travis-ci.org/kymjs/KJFrameForAndroid)
 [![BlackDuck OpenHUB](https://www.openhub.net/p/KJFrameForAndroid/widgets/project_thin_badge.gif)](https://www.openhub.net/p/KJFrameForAndroid)<br>
 *explain: thinks for you follow this framework.I'll a little bit of English.So,hope you can understand my translation.You can tell me letter for kymjs123@gmail.com*<br>
 ## What KJFrameForAndroid?
@@ -160,7 +159,7 @@ kjh.urlPost("http://my.oschina.net/kymjs/blog", params, new StringRespond(){
 
 	@Override
 	public void failure(Throwable t, int errorNo, String strMsg) {
-		ViewInject.toast("网络加载失败，请检查您的网络");
+		ViewInject.toast("net error");
 	}
 });
 
@@ -195,7 +194,7 @@ kjh.urlDownload(mEt.getText().toString(), "/storage/sdcard0/3.png",file);
 
 ## DBLibrary
 in android orm framework. Make use of sqlite handle. one line just to add/delete/update/query. holder one-more,more-one entity<br>
-About DataBase function，comes frome to afinal object. Thinks.[https://github.com/kymjs/afinal]<br>
+About DataBase function，comes frome to finaldb object. Thinks.[finaldb](https://github.com/kymjs/afinal)<br>
 ```java
 // data file
 KJDB db = KJDB.create(this);
