@@ -61,7 +61,7 @@ public class TabExample extends BaseActivity {
 in topology method called queue：<br>
 *setRootView();<br>
 *@BindView<br>
-*initDataWithThread();（asynchronous，called in thread）<br>
+*initDataWithThread();（asynchronous,can do time consuming）<br>
 *initData();<br>
 *initWidget();<br>
 *registerBroadcast();<br>
