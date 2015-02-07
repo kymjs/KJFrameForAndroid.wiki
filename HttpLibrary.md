@@ -1,10 +1,10 @@
 #HttpLibrary Summary
-As you know as an Android developer, you can't make a network call on the UI thread, and on the other hand you can't touch UI elements on any other thread than this one. So you need to manage threading.So you need to manage threading. In the HttpLibrary, threading is done using asynchronous methods and callback interfaces to implement.
-More detailed configuration policies, see the sample code in the repository.
+As you know as an Android developer, you can't make a network call on the UI thread, and on the other hand you can't touch UI elements on any other thread than this one. So you need to manage threading.So you need to manage threading. In the HttpLibrary, threading is done using asynchronous methods and callback interfaces to implement.<br>
+More detailed configuration policies, see the sample code in the repository.<br>
 Enjoy it! Any question? You can ask for me: kymjs123(wechat) or kymjs123@gmail.com.
 
 ##surprise to you
-What is the most troublesome for internet application. It's Http data cache. Now, you don't need to consider this,because KJFrameForAndroid have a caching reverse proxy. Default: first request,it will save the response data. Within five minutes the second request the same interface, it will return the cached data. And, you can configure the cache valid time, it is best treated differently WiFi and cellular networks.
+What is the most troublesome for internet application. It's Http data cache. Now, you don't need to consider this,because KJFrameForAndroid have a caching reverse proxy. Default: first request,it will save the response data. Within five minutes the second request the same interface, it will return the cached data. And, you can configure the cache valid time, it is best treated differently WiFi and cellular networks.<br>
 
 ##How to use
 // get mode or post mode request JSON data example
