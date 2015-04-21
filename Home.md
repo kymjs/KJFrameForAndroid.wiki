@@ -2,16 +2,16 @@
 #[![logo](https://github.com/kymjs/KJFrameForAndroid/blob/master/KJLibraryExample/res/drawable-xhdpi/ic_launcher.png)](https://github.com/kymjs/KJFrameForAndroid)KJFrameForAndroid
 [![Android Arsenal](http://img.shields.io/badge/Android%20Arsenal-KJFrameForAndroid-blue.svg?style=flat)](http://android-arsenal.com/details/1/836)
 [![BlackDuck OpenHUB](https://www.openhub.net/p/KJFrameForAndroid/widgets/project_thin_badge.gif)](https://www.openhub.net/p/KJFrameForAndroid)
-[![OpenSourceLab](https://www.kymjs.com/logo_s2.gif)](http://www.oschina.net/p/kjframeforandroid)<br>
+[![OpenSourceLab](https://www.kymjs.com/image/logo_s.png)](http://www.kymjs.com/)<br>
 
 ## What is KJFrameForAndroid
 KJFrameForAndroid is also called KJLibrary. It's an Android ORM and IOC framework and includes UILibrary, PluginLibrary, HttpLibrary, BitmapLibrary, DBLibrary. KJFrameForAndroid is designed to wrap complexity of the Android native SDK and keep things simple.<br>
 However,KJFrameForAndroid is free open source object. Thanks for you follow this KJFrameForAndroid.<br>
 
 ## KJFrameForAndroid links
-* QQ group：[257053751](http://jq.qq.com/?_wv=1027&k=WoM2Aa)(开发者群1)，[201055521](http://jq.qq.com/?_wv=1027&k=MBVdpK)(开发者群2)<br>
-* 国内用户请访问git.osc：[http://git.oschina.net/kymjs/KJFrameForAndroid](http://git.oschina.net/kymjs/KJFrameForAndroid)<br>
-* version log [https://github.com/kymjs/KJFrameForAndroid/blob/master/debug_log.txt](https://github.com/kymjs/KJFrameForAndroid/blob/master/debug_log.txt)<br>
+* QQ Group：[257053751](http://jq.qq.com/?_wv=1027&k=WoM2Aa)(dev group1)，[201055521](http://jq.qq.com/?_wv=1027&k=MBVdpK)(dev group2)<br>
+* More my open source project: [OpenSourceLab](http://www.kymjs.com/)
+* My blog: http://blog.kymjs.com/
 
 ## usage
 1、Copy jar [KJFrameForAndroid_v2.x](https://github.com/kymjs/KJFrameForAndroid/tree/master/binrary) to your project.<br>
@@ -20,7 +20,7 @@ However,KJFrameForAndroid is free open source object. Thanks for you follow this
 		[BitmapLibrary](https://github.com/kymjs/KJFrameForAndroid/wiki/BitmapLibrary)<br>
 		[HttpLibrary](https://github.com/kymjs/KJFrameForAndroid/wiki/HttpLibrary)<br>
 		[DBLibrary](https://github.com/kymjs/KJFrameForAndroid/wiki/DBLibrary)<br>
-3、Used in real project example: [KJMusic player](https://github.com/KJMusicPlayer/KJMusic)<br>
+3、Used in real project example: [KJMusic player](https://github.com/KJFrame/KJMusic) [My Blog Client](https://github.com/KJFrame/KJBlog) <br>
 *make use of KJFrameForAndroid works on Android 3.0 or higher and need permission in your AndroidManifest.xml*
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />
@@ -46,5 +46,5 @@ However,KJFrameForAndroid is free open source object. Thanks for you follow this
  ```
 ## About Me
 I am kymjs, From ShenZhen China.<br>
-blog：http://my.oschina.net/kymjs/blog<br>
+blog：http://blog.kymjs.com/<br>
 email：kymjs123@gmail.com<br>
