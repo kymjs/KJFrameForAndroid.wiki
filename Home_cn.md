@@ -5,14 +5,8 @@
 [![OpenSourceLab](https://www.kymjs.com/image/logo_s.png)](http://www.kymjs.com/)<br>
 
 ## KJFrameForAndroid简介
-* KJFrameForAndroid * 又叫KJLibrary，是一个android的orm 和 ioc 框架。同时封装了android中的Bitmap与Http操作的框架，使其更加简单易用；<br>
+*KJFrameForAndroid* 又叫KJLibrary，是一个android的orm 和 ioc 框架。同时封装了android中的Bitmap与Http操作的框架，使其更加简单易用；<br>
 KJFrameForAndroid的设计思想是通过封装Android原生SDK中复杂的复杂操作而达到简化Android应用级开发，最终实现快速而又安全的开发APP。我们提倡用最少的代码，完成最多的操作，用最高的效率，完成最复杂的功能。<br>
-
-## KJFrameForAndroid 相关链接
-* QQ 群：[257053751](http://jq.qq.com/?_wv=1027&k=WoM2Aa)(群1(已满))，[201055521](http://jq.qq.com/?_wv=1027&k=MBVdpK)(群2)<br>
-* 更多我的开源项目: [开源实验室](http://www.kymjs.com/)
-* 我的博客: http://blog.kymjs.com/
-* 关于我: [张涛就是我](http://blog.kymjs.com/about)
 
 ## 使用方法
 1、复制jar包 [KJFrameForAndroid_v2.x](https://github.com/kymjs/KJFrameForAndroid/tree/master/binrary) 到你工程的/libs目录中.<br>
