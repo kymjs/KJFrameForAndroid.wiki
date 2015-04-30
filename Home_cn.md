@@ -14,7 +14,7 @@ KJFrameForAndroid的设计思想是通过封装Android原生SDK中复杂的复�
 		[MVC模块](https://github.com/kymjs/KJFrameForAndroid/wiki/MVCLibrary_cn)<br>
 		[Bitmap加载](https://github.com/kymjs/KJFrameForAndroid/wiki/BitmapLibrary_cn)<br>
 		[Http请求](https://github.com/kymjs/KJFrameForAndroid/wiki/HttpLibrary_cn)<br>
-		[数据库模块](https://github.com/kymjs/KJFrameForAndroid/wiki/DBLibrary_cn)<br>
+		[数据库模块](https://github.com/kymjs/KJFrameForAndroid/wiki/DBLibrary)<br>
 3、更多在实际项目中使用的Demo: [音乐播放器](https://github.com/KJFrame/KJMusic) [爱看博客客户端](https://github.com/KJFrame/KJBlog) <br>
 4、框架API文档：[http://kjframe.github.io](http://kjframe.github.io/)
 *注，KJFrameForAndroid需要在AndroidManifest.xml 中声明如下权限*
