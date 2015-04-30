@@ -11,12 +11,13 @@ KJFrameForAndroid的设计思想是通过封装Android原生SDK中复杂的复�
 ## 使用方法
 1、复制jar包 [KJFrameForAndroid_v2.x](https://github.com/kymjs/KJFrameForAndroid/tree/master/binrary) 到你工程的/libs目录中.<br>
 2、查看各个模块的使用帮助<br>
-		[MVC模块](https://github.com/kymjs/KJFrameForAndroid/wiki/UILibrary_cn)<br>
+		[MVC模块](https://github.com/kymjs/KJFrameForAndroid/wiki/MVCLibrary_cn)<br>
 		[Bitmap加载](https://github.com/kymjs/KJFrameForAndroid/wiki/BitmapLibrary_cn)<br>
 		[Http请求](https://github.com/kymjs/KJFrameForAndroid/wiki/HttpLibrary_cn)<br>
 		[数据库模块](https://github.com/kymjs/KJFrameForAndroid/wiki/DBLibrary_cn)<br>
 3、更多在实际项目中使用的Demo: [音乐播放器](https://github.com/KJFrame/KJMusic) [爱看博客客户端](https://github.com/KJFrame/KJBlog) <br>
-*注，KJFrameForAndroid最低支持3.0版本，并需要在AndroidManifest.xml 中声明如下权限*
+4、框架API文档：[http://kjframe.github.io](http://kjframe.github.io/)
+*注，KJFrameForAndroid需要在AndroidManifest.xml 中声明如下权限*
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
