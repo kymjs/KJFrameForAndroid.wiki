@@ -1,4 +1,4 @@
-#简介
+#UILibrary模块简介
 UILibrary包含了一个Activity(Fragment)继承链。在通常的开发中，我们经常把数据初始化、findview、控件的显示等等的方法都写在onCreate中，这样会造成onCreate方法过于臃肿，而使用MVC模块的基类Activity(Fragment)可以轻松解决这个问题。<br>
 
 基类中各个方法的调用顺序：<br>
