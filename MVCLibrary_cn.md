@@ -12,7 +12,7 @@ registerBroadcast(); //用于注册广播与上下文菜单<br>
 
 ##还有更多惊喜
 使用UILibrary，你可以只需要一行代码就完成控件的findview并设置点击事件，就像下面的示例，只需要添加@BindView注解就能实现了。<br>
-同时框架中自带了少量开发中所必须的自定义控件，例如上下拉ListView，圆形ImageView等。具体用法可以查看Demo中的使用。
+同时框架中自带了少量开发中所必须的自定义控件，例如上下拉ScrollView，圆形ImageView等。具体用法可以查看Demo中的使用。
 
 ##基类使用演示
 ```java
