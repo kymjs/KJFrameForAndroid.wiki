@@ -1,6 +1,5 @@
 #DBLibrary Summary
 DBLibrary 来自开源项目 afinal->[finalDB](https://github.com/yangfuhai/afinal)   
-in android orm framework. Make use of sqlite handle. one line just to add/delete/update/query. holder one-more,more-one entity
 一个Android中的orm框架。你可以使用一行代码对sqlite做增删改查操作，并且知道一对多多对一关联字段。
 
 ```java
