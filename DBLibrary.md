@@ -1,4 +1,5 @@
 #DBLibrary Summary
+DBLibrary come from afinal->[finalDB](https://github.com/yangfuhai/afinal)   
 in android orm framework. Make use of sqlite handle. one line just to add/delete/update/query. holder one-more,more-one entity
 
 ```java
